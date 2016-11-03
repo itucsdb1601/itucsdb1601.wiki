@@ -12,3 +12,6 @@ User_loginname is updated.
 
 [![delete_profile.png](https://s15.postimg.org/jkdijip3f/delete_profile.png)](https://postimg.org/image/ygc1r40hz/)
 delete the account from the user_login table.
+
+[![pgadmin_user_login.png](https://s17.postimg.org/5iu9msrgf/pgadmin_user_login.png)](https://postimg.org/image/xiyd72uwr/)
+user_login table in pg admin
