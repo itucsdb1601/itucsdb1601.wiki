@@ -1,0 +1,3 @@
+![](https://s18.postimg.org/4yyaw61qx/Screen_Shot_2016_11_29_at_22_19_39.png)
+
+Here, user is required to enter a valid username that is already existed in user_login table. If the entry is not present, buttons shown on the page do not perform any action. If the user enters existed username, Add to Follower List adds this user to follower table, Add to Following List adds to following table, and lastly Add to Blocked List does the same operation for blocked table.
