@@ -7,5 +7,7 @@ Unfortunately, even though a working version of the universities.html and univer
 
 [![unismain.png](https://s16.postimg.org/e3f1rzumd/unismain.png)](https://postimg.org/image/zd2o2uawx/)
 
-A university class was added to the database as university.py and necessary database.py and server.py were added. If the source code was observed, the changes made can clearly be seen. Hopefully, there will be some updated database screenshot in the wiki as soon as possible.
+A university class was added to the database as university.py and necessary database.py and server.py were added. If the source code was observed, the changes made can clearly be seen. A screenshot from the universities.html page when run in localhost after a successful push is below.
 
+
+[![localhost_universities.png](https://s3.postimg.org/6rcibxuxf/localhost_universities.png)](https://postimg.org/image/6rcibxuxb/)
